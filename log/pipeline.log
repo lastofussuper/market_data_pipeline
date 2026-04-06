@@ -1,0 +1,184 @@
+2026-04-06 01:06:53,292-INFO-starting pipeline for BTC-USDT
+2026-04-06 01:11:59,685-INFO-starting pipeline for BTC-USDT
+2026-04-06 01:12:01,347-ERROR-pipeline failed The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 6, in extract_market_data
+    if not df:
+  File "C:\Users\wenzh\anaconda3\envs\market_data_pipeline\lib\site-packages\pandas\core\generic.py", line 1580, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-04-06 01:15:04,375-INFO-starting pipeline for BTC-USDT
+2026-04-06 01:15:06,398-INFO-extracted 0 rows
+2026-04-06 01:15:06,400-ERROR-pipeline failed Series.isna() got an unexpected keyword argument 'axis'
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 32, in run_pipeline
+    df_transformed =transform_market_data(df_raw, ticker =ticker, batch_id =batch_id)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\transform.py", line 31, in transform_market_data
+    if df['date'].isna(axis=0).any():
+TypeError: Series.isna() got an unexpected keyword argument 'axis'
+2026-04-06 01:15:16,762-INFO-starting pipeline for BTC-USD
+2026-04-06 01:15:17,295-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:16:10,201-INFO-starting pipeline for BTC-USD
+2026-04-06 01:16:10,707-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:17:43,392-INFO-starting pipeline for BTC-USD
+2026-04-06 01:17:43,835-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:18:38,061-INFO-starting pipeline for BTC-USD
+2026-04-06 01:18:38,503-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:26:51,057-INFO-starting pipeline for BTC-USD
+2026-04-06 01:26:51,646-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:29:39,209-INFO-starting pipeline for BTC-USD
+2026-04-06 01:29:39,727-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:31:31,164-INFO-starting pipeline for BTC-USD
+2026-04-06 01:31:31,829-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:32:01,607-INFO-starting pipeline for BTC-USD
+2026-04-06 01:32:02,068-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:34:26,101-INFO-starting pipeline for BTC-USD
+2026-04-06 01:34:26,582-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:36:18,136-INFO-starting pipeline for BTC-USD
+2026-04-06 01:36:18,581-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:39:47,331-INFO-starting pipeline for BTC-USD
+2026-04-06 01:39:47,769-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:49:12,529-INFO-starting pipeline for BTC-USD
+2026-04-06 01:49:13,045-ERROR-pipeline failed no data returned for tickerBTC-USD
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker}')
+ValueError: no data returned for tickerBTC-USD
+2026-04-06 01:51:20,672-INFO-starting pipeline for BTC-USD
+2026-04-06 01:51:21,177-ERROR-pipeline failed no data returned for tickerBTC-USD,period6mo,interval1d
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 29, in run_pipeline
+    df_raw =extract_market_data(ticker=ticker,period=period, interval =interval)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\extract.py", line 7, in extract_market_data
+    raise ValueError(f'no data returned for ticker{ticker},period{period},interval{interval}')
+ValueError: no data returned for tickerBTC-USD,period6mo,interval1d
+2026-04-06 01:53:30,581-INFO-starting pipeline for BTC-USD
+2026-04-06 01:53:31,073-INFO-extracted 183 rows
+2026-04-06 01:53:31,077-ERROR-pipeline failed Series.isna() got an unexpected keyword argument 'axis'
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 32, in run_pipeline
+    df_transformed =transform_market_data(df_raw, ticker =ticker, batch_id =batch_id)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\transform.py", line 31, in transform_market_data
+    if df['date'].isna(axis=0).any():
+TypeError: Series.isna() got an unexpected keyword argument 'axis'
+2026-04-06 01:57:52,290-INFO-starting pipeline for BTC-USD
+2026-04-06 01:57:52,881-INFO-extracted 183 rows
+2026-04-06 01:57:52,904-ERROR-pipeline failed "['dialy_return'] not in index"
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 32, in run_pipeline
+    df_transformed =transform_market_data(df_raw, ticker =ticker, batch_id =batch_id)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\transform.py", line 59, in transform_market_data
+    df =df[['date','ticker','open','high','low','close',
+  File "C:\Users\wenzh\anaconda3\envs\market_data_pipeline\lib\site-packages\pandas\core\frame.py", line 4119, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+  File "C:\Users\wenzh\anaconda3\envs\market_data_pipeline\lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Users\wenzh\anaconda3\envs\market_data_pipeline\lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['dialy_return'] not in index"
+2026-04-06 01:58:21,223-INFO-starting pipeline for BTC-USD
+2026-04-06 01:58:21,630-INFO-extracted 183 rows
+2026-04-06 01:58:21,637-INFO-transformed dataset shape: (7, 11)
+2026-04-06 01:58:21,638-ERROR-pipeline failed 'DataFrame' object has no attribute 'itertuple'
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 35, in run_pipeline
+    upsert_market_data(df_transformed,conn)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\load.py", line 11, in upsert_market_data
+    rows =list(df.itertuple(index = False, name =None))
+  File "C:\Users\wenzh\anaconda3\envs\market_data_pipeline\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+AttributeError: 'DataFrame' object has no attribute 'itertuple'
+2026-04-06 01:58:41,602-INFO-starting pipeline for BTC-USD
+2026-04-06 01:58:42,115-INFO-extracted 183 rows
+2026-04-06 01:58:42,123-INFO-transformed dataset shape: (7, 11)
+2026-04-06 01:58:42,125-ERROR-pipeline failed Error binding parameter 0 - probably unsupported type.
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 35, in run_pipeline
+    upsert_market_data(df_transformed,conn)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\load.py", line 12, in upsert_market_data
+    conn.executemany(sql,rows)
+sqlite3.InterfaceError: Error binding parameter 0 - probably unsupported type.
+2026-04-06 02:00:29,494-INFO-starting pipeline for BTC-USD
+2026-04-06 02:00:30,020-INFO-extracted 181 rows
+2026-04-06 02:00:30,024-ERROR-pipeline failed 'PeriodProperties' object has no attribute 'date'
+Traceback (most recent call last):
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\pipeline.py", line 32, in run_pipeline
+    df_transformed =transform_market_data(df_raw, ticker =ticker, batch_id =batch_id)
+  File "C:\Users\wenzh\OneDrive\桌面\market_data_pipeline\src\transform.py", line 33, in transform_market_data
+    df['date']=df['date'].dt.to_period('M').dt.date
+AttributeError: 'PeriodProperties' object has no attribute 'date'
+2026-04-06 02:00:49,827-INFO-starting pipeline for BTC-USD
+2026-04-06 02:00:50,289-INFO-extracted 181 rows
+2026-04-06 02:00:50,294-INFO-transformed dataset shape: (181, 11)
+2026-04-06 02:00:50,304-INFO-loaded market data into database
+2026-04-06 02:00:50,310-INFO-pipeline completed successfully

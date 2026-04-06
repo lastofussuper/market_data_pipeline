@@ -1,0 +1,10 @@
+database:
+  path: data/market_data.db 
+
+market_data:
+  ticker: BTC-USD
+  period: 6mo
+  interval: 1d
+
+pipeline:
+  log_file: log/pipeline.log
