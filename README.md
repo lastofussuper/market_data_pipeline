@@ -28,3 +28,6 @@ This project demonstrates a simplified production level ETL pipeline for market 
 
 4. ##Observe##
 - Log execution steps and pipeline status
+5. ##Tech Stack##
+- BeautifulSoup
+- JSON
